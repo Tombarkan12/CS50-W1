@@ -57,7 +57,7 @@ export default function InboxPage({ onLogout }: Props) {
           </svg>
         </button>
 
-        <h1 className="font-bold text-gray-900 text-lg tracking-tight">SwipeMail</h1>
+        <h1 className="font-bold text-gray-900 text-lg tracking-tight">Email Tinder</h1>
 
         <button
           className="text-sm text-gray-400 font-medium"

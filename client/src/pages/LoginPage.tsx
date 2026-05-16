@@ -7,7 +7,7 @@ export default function LoginPage({ onLogin: _onLogin }: Props) {
     <div className="h-full flex flex-col items-center justify-center bg-gradient-to-br from-blue-50 to-indigo-100 px-6">
       <div className="text-center mb-12">
         <div className="text-6xl mb-4">✉️</div>
-        <h1 className="text-3xl font-bold text-gray-900 mb-2">SwipeMail</h1>
+        <h1 className="text-3xl font-bold text-gray-900 mb-2">Email Tinder</h1>
         <p className="text-gray-500 text-lg">Triage your inbox, one swipe at a time</p>
       </div>
 
